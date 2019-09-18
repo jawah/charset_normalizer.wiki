@@ -20,3 +20,4 @@ my_byte_str.decode('cp1252') == my_byte_str.decode('cp1256') == my_byte_str.deco
 # Print True !
 ```
 
+There is no wrong answer to decode `my_byte_str` to get the exact same result. This is were this library differ from others. There's not specific prober per encoding table. 
